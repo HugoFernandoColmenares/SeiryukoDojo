@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Seiryoku Dojo - Escuela de Judo para niños y adultos. Aprende disciplina, respeto y técnica con eficiencia máxima.">
+    <title>Seiryoku Dojo | Camino de la Suavidad</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Enlace de salto para accesibilidad por teclado -->
+    <a href="#inicio" class="skip-link">Saltar al contenido principal</a>
+
+    <header>
+        <nav class="container" aria-label="Navegación principal">
+            <div class="logo">SEIRYOKU <span>DOJO</span></div>
+            <!-- Botón de menú para móviles -->
+            <button class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#judo">¿Qué es Judo?</a></li>
+                <li><a href="#horarios">Horarios</a></li>
+                <li><a href="#contacto" class="btn-nav">Inscríbete</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section id="inicio" class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/BannerHorizontal.png');">
+            <div class="container hero-content">
+                <h1>SEIRYOKU DOJO</h1>
+                <p class="tagline">Eficiencia Máxima, Crecimiento Mutuo</p>
+                <div class="hero-info">
+                    <div class="info-item">
+                        <i class="fas fa-child"></i>
+                        <span>Niños: Mar, Jue, Sáb</span>
+                        <span>De 8:00 a.m. a 9:30 a.m.</span>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-user-tie"></i>
+                        <span>Adultos: Lun, Mié, Vie</span>
+                        <span>De 7:30 p.m. a 9:30 p.m.</span>
+                    </div>
+                </div>
+                <a href="https://wa.me/3102135195" class="btn-cta">¡Primera Clase Gratis!</a>
+                <p><i class="fas fa-map-marker-alt"></i> Floridablanca y Bucaramanga</p>
+                <p><i class="fab fa-whatsapp"></i> +57 316 5028707</p>
+            </div>
+        </section>
+
+        <section id="judo" class="container section">
+            <h2 class="section-title">¿Qué es el Judo?</h2>
+            <div class="judo-grid">
+                <div class="judo-text">
+                    <p>El Judo es más que un deporte de combate; es un sistema educativo fundado por Jigoro Kano. Se basa en el principio de <strong>"Ju"</strong> (suavidad), que enseña a utilizar la fuerza del oponente en su contra.</p>
+                    <p>En <strong>Seiryoku Dojo</strong>, nos enfocamos en el desarrollo físico y mental, fomentando valores como el respeto, la cortesía y la perseverancia tanto en niños como en adultos.</p>
+                </div>
+                <div class="judo-values">
+                    <div class="value-card"><i class="fas fa-heart"></i><p>Respeto</p></div>
+                    <div class="value-card"><i class="fas fa-brain"></i><p>Disciplina</p></div>
+                    <div class="value-card"><i class="fas fa-users"></i><p>Comunidad</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="horarios" class="bg-light">
+            <div class="container section">
+                <h2 class="section-title">Horarios y Actividades</h2>
+                
+                <h3><i class="fas fa-shapes"></i> Juvenil / Niños</h3>
+                <div class="schedule-container">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Día</th>
+                                <th>Horario</th>
+                                <th>Actividad</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Martes</td><td>8:00 a.m. - 9:30 a.m.</td><td>Habilidades y destrezas</td></tr>
+                            <tr><td>Jueves</td><td>8:00 a.m. - 9:30 a.m.</td><td>Entrenamiento Judo</td></tr>
+                            <tr><td>Sábado</td><td>8:00 a.m. - 9:30 a.m.</td><td>Físico / Judo Técnico</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <h3><i class="fas fa-user-ninja"></i> Adultos</h3>
+                <div class="schedule-container">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Día</th>
+                                <th>Horario</th>
+                                <th>Actividad</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr><td>Lunes</td><td>7:30 p.m. - 9:00 p.m.</td><td>Judo Técnico</td></tr>
+                            <tr><td>Miércoles</td><td>7:30 p.m. - 9:00 p.m.</td><td>Tachi Waza (Pie)</td></tr>
+                            <tr><td>Viernes</td><td>7:30 p.m. - 9:00 p.m.</td><td>Ne Waza (Suelo)</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto">
+        <!-- ... resto del footer ... -->
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h4>Seiryoku Dojo</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Carrera 26# 200-03 segundo piso barrio brisas de la florida, Floridablanca</p>
+                <p><i class="fab fa-whatsapp"></i> +57 316 5028707</p>
+            </div>
+            <div class="footer-social">
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Seiryoku Dojo - Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
