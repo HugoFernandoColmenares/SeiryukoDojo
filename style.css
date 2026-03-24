@@ -146,6 +146,7 @@ nav {
     justify-content: center;
     text-align: center;
     color: var(--white);
+    background-image: linear-gradient(to right, rgba(255,0,0,0), rgba(0,0,0,0.6)), url('img/BannerHorizontal.png');
     padding: 40px 0;
 }
 
@@ -366,6 +367,19 @@ footer {
         justify-content: flex-end;
     }
 
+    /* Grid para dejar 30% de espacio a la imagen (vía columna vacía) */
+    .hero-content {
+        display: grid;
+        grid-template-columns: 30% 1fr;
+        align-items: center;
+        width: 100%;
+    }
+
+    /* Aseguramos que el contenido empiece en la segunda columna */
+    .hero-content > * {
+        grid-column: 2;
+    }
+
     .hero h1 {
         font-size: 5rem;
     }
@@ -375,17 +389,21 @@ footer {
     }
 
     .hero-info {
-        flex-direction: row;
-        justify-content: flex-end;
-        gap: 40px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* 2x2 para acomodar los 4 bloques mejor */
+        justify-items: end;
+        gap: 30px 40px;
+        margin-bottom: 40px;
     }
 
     .info-item {
-        font-size: 1.5rem;
+        font-size: 1.3rem;
+        align-items: flex-end; /* Alineación a la derecha para consistencia */
     }
 
     .btn-cta {
         font-size: 1.5rem;
+        justify-self: end; /* Alinea el botón a la derecha en el grid */
     }
 
     .footer-content {
